@@ -1,0 +1,13 @@
+Modelos 3D usados en esta web (todos con licencia CC BY 4.0, http://creativecommons.org/licenses/by/4.0/).
+Los hemos optimizado para la web y al PC completo le hemos añadido una animación de despiece.
+
+- "Dream Computer Setup" (https://sketchfab.com/3d-models/dream-computer-setup-82f78bbaf2d34f01af854a52151dbf49) by Daniel Cardona (https://sketchfab.com/DanielCardonaArt)
+- "Motherboard MSI Z790 Low Poly" (https://sketchfab.com/3d-models/motherboard-msi-z790-low-poly-7ac2ed91599a4239aba96770a00874ce) by cityon360 (https://sketchfab.com/cityon360)
+- "Chip" (https://sketchfab.com/3d-models/chip-391d1d514d294c6db34c5e672e88c6e9) by cityon360
+- "Kingston FURY DDR5 Low Poly" (https://sketchfab.com/3d-models/kingston-fury-ddr5-low-poly-bcb196fb929843f485e61fc75727e915) by cityon360
+- "SSD Samsung 980 PRO 1TB" (https://sketchfab.com/3d-models/ssd-samsung-980-pro-1tb-208b846d5a5948368b4ad0676bf4ab97) by cityon360
+- "GeForce RTX 4080 Aero Low-Poly" (https://sketchfab.com/3d-models/geforce-rtx-4080-aero-low-poly-4a18bbc978104cf38a30512caa8dfbe5) by cityon360
+- "Power Unit Phanteks REVOLT PRO Low-Poly" (https://sketchfab.com/3d-models/power-unit-phanteks-revolt-pro-low-poly-58e5c0054c4d424ea0080abbe2efecbc) by cityon360
+
+Librerías: model-viewer (Google, licencia Apache 2.0) y anime.js (licencia MIT).
+Fuente: Archivo (licencia SIL Open Font License).

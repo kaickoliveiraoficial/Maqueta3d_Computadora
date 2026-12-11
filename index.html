@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anatomía de un PC, maqueta 3D interactiva</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="lib/model-viewer.min.js"></script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <div>
+      <h1 class="titulo">Anatomía de un PC</h1>
+      <p class="subtitulo">Maqueta 3D interactiva de las piezas de un ordenador</p>
+    </div>
+    <nav class="controles">
+      <button class="boton activo" id="btn-montado">Montado</button>
+      <button class="boton" id="btn-despiezado">Despiezado</button>
+      <button class="boton" id="btn-girar">Girar</button>
+      <button class="boton" id="btn-centrar">Vista general</button>
+    </nav>
+  </header>
+
+  <main class="contenido">
+
+    <nav class="lista">
+      <h2>Piezas</h2>
+      <ol id="lista-piezas"></ol>
+    </nav>
+
+    <section class="escena">
+      <model-viewer
+        id="visor"
+        src="modelos/pc.glb"
+        alt="Ordenador de sobremesa en una caja abierta"
+        camera-controls
+        animation-name="Despiece"
+        camera-orbit="25deg 78deg 92%"
+        min-camera-orbit="auto auto 5m"
+        interpolation-decay="120"
+        shadow-intensity="1"
+        interaction-prompt="none">
+        <div class="carga" slot="progress-bar" id="carga">Cargando maqueta 3D… <span id="porcentaje">0 %</span></div>
+      </model-viewer>
+
+      <p class="aviso" id="aviso-servidor" hidden>
+        Abre la página con <b>Live Server</b> (en VS Code: clic derecho en index.html y "Open with Live Server").
+        Con doble clic, el navegador no deja cargar los modelos 3D.
+      </p>
+    </section>
+
+    <aside class="ficha" id="ficha">
+      <div class="ficha-cuerpo">
+        <h2>Un ordenador por dentro</h2>
+        <p class="ficha-que">Un ordenador recibe datos, los procesa y devuelve un resultado. Dentro de la caja, cada pieza tiene su papel: unas calculan, otras guardan información y otras reparten la energía o sacan el calor.</p>
+        <button class="boton boton-principal" id="btn-recorrido">Empezar recorrido</button>
+
+        <h3>Cómo usarla</h3>
+        <ul class="ayuda">
+          <li>Arrastra el modelo para girarlo. Con la rueda del ratón te acercas o te alejas.</li>
+          <li>Pulsa un número o el nombre de una pieza para ver su ficha.</li>
+          <li>El modo Despiezado separa las piezas.</li>
+          <li>Con <kbd>←</kbd> y <kbd>→</kbd> pasas de una pieza a otra, y con <kbd>Esc</kbd> vuelves aquí.</li>
+        </ul>
+
+        <footer class="creditos">
+          <p>Proyecto de Sistemas Informáticos, 1.º DAW.</p>
+          <p>Grupo: Kaick Gabriel, Sergio López y Alejandro Filip.</p>
+          <details>
+            <summary>Créditos de los modelos 3D</summary>
+            <p>Todos con licencia <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>. Los hemos optimizado para la web y al PC completo le hemos añadido la animación de despiece.</p>
+            <ul>
+              <li><a href="https://sketchfab.com/3d-models/dream-computer-setup-82f78bbaf2d34f01af854a52151dbf49" target="_blank">"Dream Computer Setup"</a> de <a href="https://sketchfab.com/DanielCardonaArt" target="_blank">Daniel Cardona</a></li>
+              <li><a href="https://sketchfab.com/3d-models/motherboard-msi-z790-low-poly-7ac2ed91599a4239aba96770a00874ce" target="_blank">"Motherboard MSI Z790 Low Poly"</a> de <a href="https://sketchfab.com/cityon360" target="_blank">cityon360</a></li>
+              <li><a href="https://sketchfab.com/3d-models/chip-391d1d514d294c6db34c5e672e88c6e9" target="_blank">"Chip"</a> de cityon360</li>
+              <li><a href="https://sketchfab.com/3d-models/kingston-fury-ddr5-low-poly-bcb196fb929843f485e61fc75727e915" target="_blank">"Kingston FURY DDR5 Low Poly"</a> de cityon360</li>
+              <li><a href="https://sketchfab.com/3d-models/ssd-samsung-980-pro-1tb-208b846d5a5948368b4ad0676bf4ab97" target="_blank">"SSD Samsung 980 PRO 1TB"</a> de cityon360</li>
+              <li><a href="https://sketchfab.com/3d-models/geforce-rtx-4080-aero-low-poly-4a18bbc978104cf38a30512caa8dfbe5" target="_blank">"GeForce RTX 4080 Aero Low-Poly"</a> de cityon360</li>
+              <li><a href="https://sketchfab.com/3d-models/power-unit-phanteks-revolt-pro-low-poly-58e5c0054c4d424ea0080abbe2efecbc" target="_blank">"Power Unit Phanteks REVOLT PRO Low-Poly"</a> de cityon360</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://es.wikipedia.org/wiki/Computadora" target="_blank">Wikipedia: Computadora</a></li>
+              <li><a href="https://modelviewer.dev/" target="_blank">Documentación de model-viewer</a></li>
+              <li><a href="https://animejs.com/documentation/" target="_blank">Documentación de anime.js</a></li>
+            </ul>
+          </details>
+        </footer>
+      </div>
+    </aside>
+  </main>
+
+  <script src="lib/anime.umd.min.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/maqueta.js"></script>
+</body>
+</html>
